@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Future Bracelets",
+    "summary": "Bracelets inspired by architecture and nature",
+    "year": "2026",
+    "role": "Human Designer",
+    "caseStudy": "content/project-1.md",
+    "thumbnail": "assets/images/project-1/bracelet.png"
+  },
+  {
+    "title": "Nostalgic Cameras",
+    "summary": "Re-imagined 80s cameras",
+    "year": "2026",
+    "role": "Human Designer",
+    "caseStudy": "content/project-2.md",
+    "thumbnail": "assets/images/project-2/camera_glass.png"
+  },
+  {
+    "title": "Future Scoops",
+    "summary": "Imagined ice cream scoop forms",
+    "year": "2026",
+    "role": "Human Designer",
+    "caseStudy": "content/project-3.md",
+    "thumbnail": "assets/images/project-3/spoon_shapes.png"
+  }
+]
